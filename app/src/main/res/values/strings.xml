@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Verity AI</string>
+    <string name="mode_simple_ai">Simple AI</string>
+    <string name="mode_verity">Verity</string>
+    <string name="mood_number_label">Mood</string>
+    <string name="mood_happy">Happy</string>
+    <string name="mood_friendly">Friendly</string>
+    <string name="mood_annoyed">Annoyed</string>
+    <string name="mood_angry">Angry</string>
+    <string name="mood_professional">Professional</string>
+    <string name="input_placeholder_verity">Ask by voice or text...</string>
+    <string name="input_placeholder_simple">Ask anything professionally...</string>
+    <string name="listening_label">Listening...</string>
+    <string name="cd_mic_button">Speak with voice</string>
+    <string name="cd_send_button">Send message</string>
+    <string name="cd_tts_toggle">Toggle voice reply</string>
+    <string name="cd_reset_chat">Reset conversation</string>
+    <string name="cd_verity_avatar">Verity mood avatar</string>
+    <string name="voice_permission_rationale">Microphone permission is required to hear your voice.</string>
+    <string name="voice_unavailable">Voice recognition is unavailable on this device — you can type to chat.</string>
+    <string name="simple_ai_banner_note">Simple AI Active • Calm, accurate, professional answers</string>
+</resources>
